@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EPG bei IPTV: So bringen Sie Ordnung in Ihren Programmführer</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #333; max-width: 800px; margin: 0 auto; padding: 2rem 1rem; }
+    h1 { font-size: 2rem; margin-bottom: 1rem; color: #1a1a2e; }
+    h2 { font-size: 1.4rem; margin-top: 2rem; margin-bottom: 0.5rem; color: #1a1a2e; }
+    p { margin-bottom: 1rem; }
+    ul, ol { margin: 1rem 0 1rem 2rem; }
+    a { color: #0066cc; }
+    .back { margin-bottom: 2rem; }
+    .back a { color: #666; font-size: 0.9rem; }
+    footer { margin-top: 3rem; color: #999; font-size: 0.85rem; border-top: 1px solid #eee; padding-top: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="back"><a href="/">&larr; Back to blog</a></div>
+  <article>
+    <h1>EPG bei IPTV: So bringen Sie Ordnung in Ihren Programmführer</h1>
+    <p>Wer vom klassischen Kabel- oder Satellitenfernsehen zu IPTV wechselt, stellt oft schnell fest, dass etwas fehlt. Die Senderliste ist zwar lang, aber statt Sendungstiteln stehen da nur leere Balken oder der Hinweis „Keine Informationen“. Schuld daran ist fast immer der elektronische Programmführer, kurz <strong>EPG</strong>. Dieser Artikel erklärt, wie der EPG bei IPTV technisch funktioniert, warum er so oft Probleme macht und wie Sie ihn Schritt für Schritt zum Laufen bringen.</p>
+
+<h2>Was der EPG bei IPTV eigentlich ist</h2>
+<p>Beim Satellitenempfang kommen die Programminformationen direkt mit dem Signal ins Haus. Der Receiver liest sie einfach mit aus. Bei IPTV ist das anders: Videostream und Programmdaten sind in der Regel <em>zwei getrennte Dinge</em>.</p>
+<p>Die Senderliste liegt meist als <strong>M3U-Playlist</strong> vor. Sie enthält die Namen der Kanäle und die Adressen der Streams. Die Programmdaten dagegen stecken in einer separaten Datei im <strong>XMLTV-Format</strong>. Diese XML-Datei listet für jeden Sender, welche Sendung wann beginnt und endet, oft ergänzt um Beschreibungen, Genres und Vorschaubilder.</p>
+<p>Ihr IPTV-Player muss beide Quellen zusammenführen. Erst dann sehen Sie im Programmführer, was gerade läuft und was als Nächstes kommt.</p>
+
+<h2>Warum der Programmführer so oft leer bleibt</h2>
+<p>Die meisten EPG-Probleme haben eine von wenigen typischen Ursachen. Wer sie kennt, kann gezielt suchen statt wahllos Einstellungen zu ändern.</p>
+<h3>Die Zuordnung passt nicht</h3>
+<p>Jeder Sender in der M3U-Playlist sollte ein Attribut namens <strong>tvg-id</strong> haben. Diese Kennung muss exakt mit der Kanal-ID in der XMLTV-Datei übereinstimmen. Steht in der Playlist etwa „DasErste.de“ und in der EPG-Datei „ARD.de“, findet der Player keine Verbindung. Schon ein abweichender Groß- oder Kleinbuchstabe kann reichen, damit die Zuordnung scheitert.</p>
+<h3>Die EPG-Adresse fehlt oder ist veraltet</h3>
+<p>Manche Playlists enthalten im Kopf die Angabe <em>url-tvg</em> mit dem Link zur Programmdatei. Viele Player lesen diese automatisch aus. Fehlt sie, müssen Sie die EPG-Adresse manuell eintragen. Ändert der Anbieter die Adresse, bleibt der Programmführer ebenfalls leer.</p>
+<h3>Die Zeitverschiebung stimmt nicht</h3>
+<p>Laufen die Sendungen im Programmführer konsequent eine oder zwei Stunden versetzt, liegt das meist an der Zeitzone. XMLTV-Daten enthalten zwar Zeitzonenangaben, doch nicht jeder Player wertet sie korrekt aus. Auch die Umstellung zwischen Sommer- und Winterzeit sorgt regelmäßig für Verwirrung.</p>
+<h3>Die Datei ist zu groß</h3>
+<p>Umfangreiche EPG-Dateien für Tausende Sender können sehr groß werden. Ältere Smart-TVs oder günstige Streaming-Sticks brauchen dann lange zum Laden oder brechen den Vorgang ganz ab.</p>
+
+<h2>Den EPG richtig einrichten: Eine praktische Checkliste</h2>
+<p>Die genauen Menüpunkte unterscheiden sich je nach App, das Grundprinzip ist aber überall ähnlich. So gehen Sie vor:</p>
+<ol>
+<li><strong>EPG-Quelle prüfen:</strong> Klären Sie, ob Ihr Anbieter eine eigene XMLTV-Adresse bereitstellt. Bei Zugängen über das Xtream-Codes-Protokoll wird der EPG häufig automatisch mitgeliefert.</li>
+<li><strong>Adresse im Player eintragen:</strong> Suchen Sie in den Einstellungen nach Begriffen wie „EPG-Quelle“, „TV-Guide“ oder „XMLTV-URL“ und fügen Sie den Link ein.</li>
+<li><strong>Aktualisierungsintervall festlegen:</strong> Ein tägliches Update reicht in den meisten Fällen völlig aus. Häufigere Abrufe belasten nur Gerät und Server.</li>
+<li><strong>Zeitversatz korrigieren:</strong> Viele Player bieten eine Option für den EPG-Zeitversatz. Passen Sie diese an, falls die Zeiten nicht stimmen.</li>
+<li><strong>Manuelle Zuordnung nutzen:</strong> Gute Apps erlauben es, einzelnen Sendern per Hand einen EPG-Kanal zuzuweisen. Das ist mühsam, löst aber hartnäckige Einzelfälle.</li>
+<li><strong>Cache leeren:</strong> Nach Änderungen hilft es oft, die gespeicherten EPG-Daten zu löschen und neu laden zu lassen.</li>
+</ol>
+
+<h2>Worauf es beim Anbieter ankommt</h2>
+<p>So viel Sie auch am Player optimieren: Die Qualität des Programmführers hängt am Ende stark von der Quelle ab. Ein sauber gepflegter EPG zeichnet sich durch einige Merkmale aus:</p>
+<ul>
+<li>Die Kanal-IDs in Playlist und EPG-Datei sind <strong>einheitlich gepflegt</strong>.</li>
+<li>Die Programmdaten reichen <strong>mehrere Tage im Voraus</strong>, damit Sie auch planen können.</li>
+<li>Es gibt <strong>Sendungsbeschreibungen</strong> und nicht nur nackte Titel.</li>
+<li>Die Daten werden <strong>regelmäßig aktualisiert</strong>, sodass kurzfristige Programmänderungen berücksichtigt werden.</li>
+</ul>
+<p>Gerade bei deutschsprachigen Sendern lohnt sich ein Blick darauf, ob der EPG auch regionale Programme und Spartenkanäle abdeckt. Wer einen Dienst sucht, bei dem Senderliste und Programmführer gut aufeinander abgestimmt sind, kann sich zum Beispiel bei <a href="https://hakunaiptv8k.site">Hakuna IPTV 8K</a> umschauen und vorab die verfügbaren Optionen vergleichen. Wichtig ist in jedem Fall, dass Sie nur legale und lizenzierte Angebote nutzen.</p>
+<p>Ein praktischer Tipp: Testen Sie den EPG nach Möglichkeit, bevor Sie sich langfristig festlegen. Viele Probleme zeigen sich bereits in den ersten Tagen.</p>
+
+<h2>Mehr als nur eine Übersicht: Was ein guter EPG ermöglicht</h2>
+<p>Ein funktionierender Programmführer ist weit mehr als Komfort. Er ist die Grundlage für zahlreiche Zusatzfunktionen. Dazu gehören <strong>Erinnerungen</strong> an Sendungen, die Sie nicht verpassen wollen, und bei unterstützenden Diensten auch <strong>Aufnahmen</strong> nach Sendungstitel statt nach starren Uhrzeiten. Ebenso hängen <strong>Catch-up- oder Timeshift-Funktionen</strong>, mit denen Sie bereits gelaufene Sendungen nachträglich abrufen, meist direkt am EPG.</p>
+<p>Auch die Suche profitiert: Statt sich durch Dutzende Sender zu zappen, tippen Sie einfach den Namen Ihrer Lieblingsserie ein und sehen sofort, wann und wo sie läuft.</p>
+
+<h2>Fazit</h2>
+<p>Ein leerer Programmführer ist bei IPTV ärgerlich, aber selten ein unlösbares Problem. In den meisten Fällen liegt es an einer fehlenden EPG-Adresse, an nicht passenden Kanal-IDs oder an einer falschen Zeitzone. Wer versteht, dass Playlist und Programmdaten getrennt geliefert werden, findet die Ursache deutlich schneller. Mit einer sauberen Quelle, einem passenden Player und ein paar gezielten Einstellungen wird der EPG zu dem, was er sein soll: eine verlässliche Übersicht, die das Fernsehen über das Internet erst richtig komfortabel macht.</p>
+  </article>
+  <footer>Published 2026-12-24</footer>
+</body>
+</html>
