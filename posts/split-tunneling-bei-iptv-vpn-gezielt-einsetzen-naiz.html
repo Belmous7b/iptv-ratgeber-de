@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Split-Tunneling bei IPTV: VPN gezielt einsetzen statt alles zu tunneln</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #333; max-width: 800px; margin: 0 auto; padding: 2rem 1rem; }
+    h1 { font-size: 2rem; margin-bottom: 1rem; color: #1a1a2e; }
+    h2 { font-size: 1.4rem; margin-top: 2rem; margin-bottom: 0.5rem; color: #1a1a2e; }
+    p { margin-bottom: 1rem; }
+    ul, ol { margin: 1rem 0 1rem 2rem; }
+    a { color: #0066cc; }
+    .back { margin-bottom: 2rem; }
+    .back a { color: #666; font-size: 0.9rem; }
+    footer { margin-top: 3rem; color: #999; font-size: 0.85rem; border-top: 1px solid #eee; padding-top: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="back"><a href="/">&larr; Back to blog</a></div>
+  <article>
+    <h1>Split-Tunneling bei IPTV: VPN gezielt einsetzen statt alles zu tunneln</h1>
+    <p>Viele, die IPTV nutzen, stellen sich irgendwann eine Frage: Soll das VPN dauerhaft laufen oder lieber gar nicht? Dabei gibt es noch einen dritten Weg, über den nur selten gesprochen wird: <strong>Split-Tunneling</strong>. Damit entscheiden Sie selbst, welche Apps oder Geräte durch den verschlüsselten Tunnel laufen und welche direkt ins Internet gehen. Wie das funktioniert, wo es Sinn ergibt und wie Sie es auf typischen Streaming-Geräten einrichten, erfahren Sie in diesem Artikel.</p>
+
+<h2>Was Split-Tunneling eigentlich ist</h2>
+<p>Ein klassisches VPN leitet den gesamten Datenverkehr eines Geräts über einen entfernten Server. Das betrifft also nicht nur die IPTV-App, sondern auch Systemupdates, den Browser, Sprachassistenten und App-Stores. Jede Verbindung macht dann einen Umweg und wird zusätzlich verschlüsselt.</p>
+<p>Beim Split-Tunneling teilen Sie diesen Verkehr auf. Meist gibt es zwei Varianten:</p>
+<ul>
+<li><strong>Ausschlussmodus:</strong> Alles läuft durch das VPN, nur bestimmte Apps nicht.</li>
+<li><strong>Einschlussmodus:</strong> Nur die ausgewählten Apps laufen durch das VPN, alles andere geht direkt raus.</li>
+</ul>
+<p>Für IPTV ist das spannend, weil Live-Streams empfindlich auf Latenz und Bandbreitenschwankungen reagieren. Wer gezielt steuert, was getunnelt wird, kann Privatsphäre und Bildstabilität besser in Einklang bringen.</p>
+
+<h2>Typische Szenarien: Wann welcher Modus passt</h2>
+<h3>Szenario 1: Der Internetanbieter drosselt Streaming</h3>
+<p>Manche Nutzer beobachten, dass Streams zu bestimmten Tageszeiten auffällig stocken, während Speedtests gut aussehen. Ein möglicher Grund ist Traffic-Management beim Provider. Hier kann es helfen, <em>nur die IPTV-App</em> in den Tunnel zu schicken. Der Provider sieht dann nicht mehr, welche Art von Daten übertragen wird. Ob das tatsächlich etwas bringt, lässt sich nur durch einen direkten Vergleich mit und ohne VPN herausfinden.</p>
+<h3>Szenario 2: Privatsphäre im öffentlichen WLAN</h3>
+<p>Im Hotel oder im Ferienapartment ist das Netzwerk oft offen oder schlecht abgesichert. Hier ist der Ausschlussmodus sinnvoll: Fast alles läuft geschützt, nur Apps, die mit VPN Probleme machen, etwa bestimmte Banking- oder Mediatheken-Apps, werden ausgenommen.</p>
+<h3>Szenario 3: Das Heimnetz soll schnell bleiben</h3>
+<p>Zu Hause stören sich viele daran, dass der Fernseher mit aktivem VPN keine lokalen Geräte mehr findet, etwa einen Netzwerkspeicher, eine Medienserver-Software oder das Smartphone für die Bildschirmübertragung. Split-Tunneling löst das, indem lokale Dienste außerhalb des Tunnels bleiben.</p>
+
+<h2>So richten Sie Split-Tunneling auf gängigen Geräten ein</h2>
+<p>Nicht jedes Gerät und nicht jede VPN-App bietet die Funktion. Die Unterschiede sind deutlich:</p>
+<ol>
+<li><strong>Android TV, Google TV und Fire TV:</strong> Die meisten großen VPN-Anbieter unterstützen hier Split-Tunneling direkt in ihrer App. Meist finden Sie die Option in den Einstellungen unter Bezeichnungen wie „Split-Tunneling“, „App-Ausnahmen“ oder „Apps umgehen VPN“. Dort wählen Sie Ihre IPTV-Player-App aus der Liste.</li>
+<li><strong>Windows und macOS:</strong> Unter Windows ist die Funktion bei vielen Anbietern verbreitet. Unter macOS ist sie wegen Systemeinschränkungen seltener oder nur eingeschränkt verfügbar.</li>
+<li><strong>iPhone und iPad:</strong> Hier bieten VPN-Apps Split-Tunneling pro App in der Regel nicht an, weil das System das kaum zulässt.</li>
+<li><strong>Smart-TVs mit Tizen oder webOS:</strong> Native VPN-Apps gibt es auf diesen Systemen kaum. Wer hier tunneln will, muss das VPN auf dem Router einrichten.</li>
+</ol>
+<h3>Die Router-Variante: Split-Tunneling nach Gerät</h3>
+<p>Router mit VPN-Client-Funktion, etwa mit alternativer Firmware oder aus spezialisierten Modellreihen, erlauben oft eine Zuordnung nach Gerät. Sie legen dann fest, dass zum Beispiel nur der Wohnzimmer-Stick über das VPN läuft, während Laptop, Konsole und Smartphones direkt surfen. Das ist besonders praktisch für Fernseher, auf denen sich keine VPN-App installieren lässt.</p>
+<p>Beachten Sie aber: Die Rechenleistung des Routers begrenzt den Durchsatz im Tunnel. Ältere oder günstige Modelle schaffen bei aktiver Verschlüsselung oft deutlich weniger, als Ihr Anschluss liefern könnte. Moderne Protokolle wie <strong>WireGuard</strong> sind hier in der Regel effizienter als ältere Varianten wie OpenVPN.</p>
+
+<h2>Häufige Fehler und wie Sie sie vermeiden</h2>
+<p>Split-Tunneling ist mächtig, aber auch fehleranfällig. Diese Stolpersteine treten besonders oft auf:</p>
+<ul>
+<li><strong>DNS-Leaks:</strong> Die IPTV-App läuft zwar über das VPN, die DNS-Anfragen gehen aber weiterhin an den Provider. Aktivieren Sie in der VPN-App den DNS-Schutz und prüfen Sie das Ergebnis mit einem DNS-Leak-Test im Browser des Geräts.</li>
+<li><strong>Falsche App ausgewählt:</strong> Manche IPTV-Player nutzen separate Hintergrunddienste oder externe Player-Komponenten. Wird nur die Oberfläche getunnelt, läuft der eigentliche Stream womöglich trotzdem direkt.</li>
+<li><strong>Kill-Switch und Split-Tunneling im Konflikt:</strong> Bei einigen Anbietern funktionieren beide Funktionen nicht gleichzeitig. Lesen Sie die Hinweise in der App genau.</li>
+<li><strong>Serverwahl ignoriert:</strong> Ein weit entfernter Server erhöht die Latenz spürbar. Für Live-Sport wählen Sie am besten einen nahe gelegenen Standort.</li>
+</ul>
+<p>Wichtig ist auch die rechtliche Einordnung: Ein VPN verschleiert Verbindungen, macht aber kein Angebot legal, das es nicht ist. Entscheidend bleibt, dass Sie einen seriösen Dienst mit sauber lizenzierten Inhalten nutzen. Wer sich zu Auswahlkriterien, Gerätekompatibilität und Einrichtung weiter einlesen möchte, findet bei Anbietern wie <a href="https://hakunaiptv8k.site/blog">Hakuna IPTV 8K und deren Ratgeber-Blog</a> zusätzliche praktische Anleitungen.</p>
+
+<h2>Fazit: Gezielt tunneln statt pauschal entscheiden</h2>
+<p>Die Debatte „VPN an oder aus“ greift für IPTV oft zu kurz. Mit Split-Tunneling schützen Sie genau die Verbindungen, bei denen es Ihnen wichtig ist, und lassen alles andere ungebremst laufen. Auf Android-basierten Sticks gelingt die Einrichtung meist in wenigen Minuten, bei Smart-TVs ohne App-Unterstützung ist der Router der bessere Ort dafür.</p>
+<p>Testen Sie am besten beide Varianten, mit und ohne Tunnel für die IPTV-App, zu unterschiedlichen Tageszeiten. So sehen Sie schnell, ob das VPN in Ihrem Netz tatsächlich etwas verbessert oder nur unnötig Leistung kostet. Erst dieser Vergleich zeigt, welche Konfiguration für Ihren Haushalt wirklich passt.</p>
+  </article>
+  <footer>Published 2026-12-27</footer>
+</body>
+</html>
