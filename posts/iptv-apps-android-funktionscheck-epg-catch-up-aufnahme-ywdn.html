@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IPTV-Apps für Android im Funktionscheck: EPG, Catch-up und Aufnahme</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #333; max-width: 800px; margin: 0 auto; padding: 2rem 1rem; }
+    h1 { font-size: 2rem; margin-bottom: 1rem; color: #1a1a2e; }
+    h2 { font-size: 1.4rem; margin-top: 2rem; margin-bottom: 0.5rem; color: #1a1a2e; }
+    p { margin-bottom: 1rem; }
+    ul, ol { margin: 1rem 0 1rem 2rem; }
+    a { color: #0066cc; }
+    .back { margin-bottom: 2rem; }
+    .back a { color: #666; font-size: 0.9rem; }
+    footer { margin-top: 3rem; color: #999; font-size: 0.85rem; border-top: 1px solid #eee; padding-top: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="back"><a href="/">&larr; Back to blog</a></div>
+  <article>
+    <h1>IPTV-Apps für Android im Funktionscheck: EPG, Catch-up und Aufnahme</h1>
+    <p>Im Play Store gibt es viele IPTV-Apps, und die meisten sehen auf den ersten Blick gleich aus: links eine Senderliste, rechts das Bild, darunter eine Programmleiste. Die Unterschiede merkst du oft erst nach ein paar Wochen, wenn die Programmzeitschrift nicht mehr lädt, die Aufnahme abbricht oder das Umschalten zäh wird. In diesem Artikel geht es deshalb nicht um die nächste Rangliste. Wir sehen uns die <strong>Funktionen</strong> an, die eine gute Android-App im Alltag ausmachen, und zeigen, woran du sie erkennst.</p>
+
+<h2>Die Grundlage: Playlist-Formate und Anmeldearten</h2>
+<p>Jede IPTV-App ist nur ein Player. Die Sender kommen von deinem Anbieter, meistens auf einem von zwei Wegen:</p>
+<ul>
+<li><strong>M3U/M3U8-Playlist:</strong> Eine Textdatei oder URL mit allen Streams. Das Format ist universell, aber schlicht. Senderlogos, Gruppen und EPG-Zuordnung hängen davon ab, wie sauber die Liste gepflegt ist.</li>
+<li><strong>Xtream-Codes-API:</strong> Du meldest dich mit Server, Benutzername und Passwort an. Die App bekommt dann Live-TV, Filme, Serien und oft auch die Catch-up-Informationen strukturiert geliefert.</li>
+</ul>
+<p>Einige Apps können außerdem <em>Stalker-Portale</em> (MAC-basierte Anmeldung) einbinden. Diese Option ist seltener und nicht überall verfügbar. Prüf vor der Wahl der App, welches Format dein Anbieter nutzt. Eine App ohne Xtream-Unterstützung lässt bei einem Xtream-Zugang viele Funktionen einfach liegen.</p>
+
+<h2>Die wichtigsten Funktionen im Detail</h2>
+
+<h3>EPG: mehr als eine hübsche Tabelle</h3>
+<p>Die elektronische Programmzeitschrift (EPG) kommt meist als XMLTV-Datei. Wichtig ist, wie die App damit umgeht: Lädt sie die Daten automatisch in festen Abständen neu? Kannst du mehrere EPG-Quellen kombinieren? Lassen sich Sender ohne passende Daten <strong>von Hand zuordnen</strong>? Vor allem die manuelle Zuordnung hilft, wenn Sendernamen in Playlist und EPG leicht voneinander abweichen. <em>TiviMate</em> und <em>OTT Navigator</em> sind hier sehr flexibel, einfachere Player zeigen bei fehlender Zuordnung einfach leere Zeilen.</p>
+
+<h3>Catch-up und Timeshift</h3>
+<p>Catch-up bedeutet, dass du verpasste Sendungen direkt im EPG zurückspulen kannst. Das funktioniert nur, wenn der <strong>Anbieter</strong> das Archiv bereitstellt und die App das passende Archiv-Format unterstützt. Bei M3U-Listen stehen die Catch-up-Angaben als Attribute in der Playlist. Beim Xtream-Zugang liefert der Server sie mit. Siehst du im EPG ein kleines Uhr- oder Pfeilsymbol, ist das meistens ein gutes Zeichen.</p>
+
+<h3>Aufnahme</h3>
+<p>Lokale Aufnahmen speichern den Stream auf internem Speicher, USB-Stick oder Netzlaufwerk. Bei Sticks und Boxen mit wenig Speicher ist ein externes Ziel praktisch Pflicht. Beachte: Manche Apps schalten Aufnahmen und geplante Aufnahmen nur in der kostenpflichtigen Version frei, etwa TiviMate mit seinem Premium-Abo. Außerdem belegt eine laufende Aufnahme in der Regel eine zusätzliche Verbindung, falls du gleichzeitig einen anderen Sender schaust. Dein Zugang muss das erlauben.</p>
+
+<h3>Multiview</h3>
+<p>Mehrere Sender gleichzeitig auf dem Bildschirm sind vor allem an Bundesliga-Samstagen oder bei Turnieren beliebt. Die Funktion braucht drei Dinge: eine leistungsfähige Hardware, genug Bandbreite und einen Anbieter, der mehrere gleichzeitige Verbindungen zulässt. Auf schwachen Sticks ruckelt Multiview oft, auch wenn die App es anbietet.</p>
+
+<h3>Decoder-Wahl und Player-Einstellungen</h3>
+<p>Gute Apps lassen dich zwischen <strong>Hardware- und Software-Decoding</strong> wechseln und erlauben teilweise externe Player wie VLC oder MX Player. Das klingt technisch, rettet aber im Alltag viele Abende: Zeigt ein Sender nur ein schwarzes Bild oder hat er Tonprobleme, reicht oft schon ein Wechsel des Decoders.</p>
+
+<h2>Bekannte Apps und ihre Stärken</h2>
+<p>Statt Punkte zu verteilen, hier eine Einordnung nach Einsatzzweck:</p>
+<ol>
+<li><strong>TiviMate:</strong> Für Android TV und Google TV gebaut, mit sehr guter EPG-Darstellung, Catch-up und, in der Premium-Version, Aufnahme und Multiview. Auf Smartphones ist die App nicht gedacht.</li>
+<li><strong>OTT Navigator:</strong> Läuft auf Handy, Tablet und TV. Die App ist extrem anpassbar und stark bei Catch-up und EPG, braucht aber etwas Einarbeitung.</li>
+<li><strong>IPTV Smarters Pro:</strong> Weit verbreitet, auf Xtream-Zugänge ausgelegt, mit übersichtlichen Bereichen für Live-TV, Filme und Serien. Wer wenig konfigurieren will, kommt schnell zurecht.</li>
+<li><strong>Kodi mit PVR IPTV Simple Client:</strong> Kostenlos und quelloffen. Kodi ist ein Medienzentrum, in dem IPTV ein Teil unter vielen ist. Gut für Bastler, für reines Fernsehen aber eher umständlich.</li>
+<li><strong>VLC:</strong> Spielt M3U-Listen zuverlässig ab und taugt als Notfall- oder Testplayer, bietet aber kaum Komfort wie EPG-Raster oder Favoritenverwaltung.</li>
+</ol>
+<p>Lade Apps nur aus dem Play Store oder von der offiziellen Website des Entwicklers. Veränderte APK-Dateien aus Foren sind ein echtes Sicherheitsrisiko.</p>
+
+<h2>So testest du eine App in der Praxis</h2>
+<p>Bevor du dich auf eine App festlegst oder eine Lizenz kaufst, lohnt sich ein kurzer Praxistest mit deinem echten Zugang. Wer noch einen Anbieter sucht, etwa für Sender aus Ex-Jugoslawien, findet bei <a href="https://iptv4kbalkan.site">IPTV 4K Balkan</a> Zugänge, die sich in den gängigen Android-Apps per M3U oder Xtream einbinden lassen. Prüf dann diese Punkte:</p>
+<ul>
+<li>Wie schnell schaltet die App zwischen zwei Sendern um?</li>
+<li>Werden alle Sender korrekt im EPG angezeigt, auch die aus anderen Ländern?</li>
+<li>Funktioniert Catch-up bei den Sendern, für die der Anbieter es verspricht?</li>
+<li>Lässt sich die Senderliste sortieren, filtern und um Favoriten ergänzen?</li>
+<li>Bleibt die App auch nach einer Stunde Dauerbetrieb stabil?</li>
+</ul>
+<p>Besonders der letzte Punkt wird oft unterschätzt. Manche Apps laufen am Anfang flüssig, werden aber bei großen Playlists mit vielen tausend Einträgen träge. Dann helfen die Filter in der App oder, falls möglich, eine schlankere Playlist beim Anbieter.</p>
+
+<h2>Fazit: Erst die Funktionen, dann die App</h2>
+<p>Die perfekte IPTV-App für alle gibt es nicht. Schreib dir zuerst auf, was du wirklich brauchst, zum Beispiel EPG mit manueller Zuordnung, Catch-up, Aufnahme oder Multiview. Dann siehst du schnell, welche App passt. Wer hauptsächlich auf dem Fernseher schaut und Wert auf Komfort legt, fährt mit TiviMate gut. Wer auch auf dem Handy streamt und alles selbst einstellen möchte, ist mit OTT Navigator besser bedient. Und für den schnellen Test reicht VLC. Entscheidend ist am Ende, dass App, Gerät und Anbieter zusammenpassen.</p>
+  </article>
+  <footer>Published 2027-01-01</footer>
+</body>
+</html>
